@@ -2,7 +2,7 @@
 
 Four end-to-end Data Analyst learning projects built with **SQL, Python (pandas), Excel and Power BI** on synthetic/sample datasets.
 
-**Portfolio with live demos:** https://muse.ai/s/balaganesh-portfolio-xtxm72xms31zxoxr/UPiq522e-75-1C55i1K9gVEoch06KSfPSBphh0AKuEk
+**Portfolio with live demos:** https://balaganesh-data-analyst.netlify.app
 **LinkedIn:** https://www.linkedin.com/in/r-bala-ganesh-b78b11431
 
 ## Projects

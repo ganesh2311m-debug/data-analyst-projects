@@ -36,6 +36,6 @@ Power BI (data model, DAX measures and dashboard spec in `powerbi/`).
 
 
 ---
-Excel workbook, chart images and the full project ZIP are available from my portfolio: https://muse.ai/s/balaganesh-portfolio-xtxm72xms31zxoxr/UPiq522e-75-1C55i1K9gVEoch06KSfPSBphh0AKuEk
+Excel workbook, chart images and the full project ZIP are available from my portfolio: https://balaganesh-data-analyst.netlify.app
 
 *Synthetic/sample data — learning project.*
