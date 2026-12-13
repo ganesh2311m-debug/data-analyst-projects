@@ -1,0 +1,11 @@
+store_id,store_name,region,state,city
+ST01,Chennai Central,South,Tamil Nadu,Chennai
+ST02,Madurai City,South,Tamil Nadu,Madurai
+ST03,Coimbatore Mall,South,Tamil Nadu,Coimbatore
+ST04,Bengaluru Urban,South,Karnataka,Bengaluru
+ST05,Hyderabad City,South,Telangana,Hyderabad
+ST06,Mumbai West,West,Maharashtra,Mumbai
+ST07,Pune Central,West,Maharashtra,Pune
+ST08,Delhi North,North,Delhi,Delhi
+ST09,Jaipur City,North,Rajasthan,Jaipur
+ST10,Kolkata East,East,West Bengal,Kolkata
